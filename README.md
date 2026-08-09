@@ -78,6 +78,8 @@ java -jar target/pubsub-0.0.1-SNAPSHOT.jar
 
 The application starts on **http://localhost:8080**.
 
+**Option C — Docker:** see [DOCKER.md](DOCKER.md) for build/run commands.
+
 ## Health-check endpoint
 
 Actuator is configured minimally: only the `health` endpoint is exposed over HTTP.
