@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: pubsub
+
+server:
+  port: 8080
+
+# Minimal Actuator configuration.
+# Only expose the health endpoint over HTTP; keep everything else closed.
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
